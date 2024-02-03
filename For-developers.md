@@ -12,6 +12,14 @@ It has several methods to interact from the dev console:
 
 ## Tips
 
+### Listen to PDF context menus
+
+You can listen to the `pdf-menu` workspace event to add your own custom menu item to the context menu that pops up when you right-click in a PDF viewer.
+
+```ts
+on(name: "pdf-menu", callback: (menu: Menu, child: PDFViewerChild, data: { pageNumber: number, selection: text, annot?: AnnotationElement }) => any): EventRef;
+```
+
 ### Get PDF.js `AnnotationElement` instance from a page number & an annotation ID
 
 ```js
