@@ -25,6 +25,6 @@ console.log(annot.data)
 
 ## Resources
 
-- [The PDF specification](chrome-extension://oemmndcbldboiebfnladdacbdfmadadm/https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf).
+- [The PDF specification](https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf).
 - [pdfAnnotate](https://github.com/highkite/pdfAnnotate)'s README is a great resource for how PDFs work. Especially, [it mentions an error in the PDF specification](https://github.com/highkite/pdfAnnotate?tab=readme-ov-file#quadpoints), which was very helpful.
 - Mozilla PDF.js's recommendations: https://github.com/mozilla/pdf.js?tab=readme-ov-file#learning
