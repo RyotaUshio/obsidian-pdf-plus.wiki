@@ -1,1 +1,1 @@
-Welcome to the obsidian-pdf-plus wiki!
+Welcome to the Obsidian PDF++ wiki!
