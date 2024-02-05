@@ -1,5 +1,5 @@
 PDF++ exposes the plugin (`PDFPlus`) instance as the `pdfPlus` global variable.
-It has several methods to interact from the dev console:
+You can access various functions from `pdfPlus.api`. Its methods include:
 
 - `getPDFDocument`: get the reference to PDF.js's `PDFDocumentProxy` object
 - `getPage`: get the reference to PDF.js's `PDFPageProxy` object
