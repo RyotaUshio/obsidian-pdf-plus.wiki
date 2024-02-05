@@ -14,7 +14,7 @@ You can access various functions from `pdfPlus.api`. Its methods include:
 
 ### Listen to PDF context menus
 
-You can listen to the `pdf-menu` workspace event to add your own custom menu item to the context menu that pops up when you right-click in a PDF viewer.
+You can listen to the `pdf-menu` workspace event to add your own custom menu item to the PDF++'s custom context menu that pops up when you right-click in a PDF viewer.
 
 ```ts
 on(name: "pdf-menu", callback: (menu: Menu, data: { pageNumber: number, selection: text, annot?: AnnotationElement }) => any): EventRef;
