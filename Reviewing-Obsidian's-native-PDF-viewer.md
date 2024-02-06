@@ -13,6 +13,8 @@ Despite the built-in viewer's awesome capability, its details have not been docu
 
 `[[file.pdf#page=<PAGE>]]` will link to the `<PAGE>`-th page of `file.pdf`. Here, `<PAGE>` is a 1-based page number, which indicates how many pages the page is in the entire PDF document. It can be different from the page label printed in the document content.
 
+You can copy this link by right-clicking a thumbnail image shown in the PDF sidebar.
+
 ### Link to selection
 
 `[[file.pdf#page=<PAGE>&selection=<BEGIN_INDEX>,<BEGIN_OFFSET>,<END_INDEX>,<END_OFFSET>]]` is a link to a text selection, which is specified by the page number `<PAGE>` and the text range `<BEGIN_INDEX>`, `<BEGIN_OFFSET>`, `<END_INDEX>`, `<END_OFFSET>`.
