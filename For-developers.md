@@ -26,7 +26,7 @@ on(name: "pdf-menu", callback: (menu: Menu, data: { pageNumber: number, selectio
 // in the dev console
 const pageNumber = 2 // 1-based
 const annotationId = '1251R' // the string you get when copying a link to the annotation
-const annot = pdfPlus.getPDFViewerChild().getPage(pageNumber).annotationLayer.annotationLayer.getAnnotation(annotationId);
+const annot = pdfPlus.api.getPDFViewerChild().getPage(pageNumber).annotationLayer.annotationLayer.getAnnotation(annotationId);
 console.log(annot)
 console.log(annot.data)
 ```
