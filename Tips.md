@@ -1,1 +1,1 @@
-- https://github.com/RyotaUshio/obsidian-pdf-plus/issues/40#issuecomment-1931475396
+A list of useful tips.
