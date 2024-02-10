@@ -8,7 +8,8 @@ Hotkey setting:
 
 PDF++ setting:
 
-<img width="836" alt="image" src="https://github.com/RyotaUshio/obsidian-pdf-plus/assets/72342591/4076bcd2-18e8-4adf-a060-9cec6e65c8ce">
+<img width="673" alt="image" src="https://github.com/RyotaUshio/obsidian-pdf-plus/assets/72342591/59206f8a-7920-474b-90e8-fbd06620d91e">
+
 
 
 ### Even faster workflow with the auto-pasting command
