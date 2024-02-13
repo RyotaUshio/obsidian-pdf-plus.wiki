@@ -32,7 +32,7 @@ to transform the backlinks pane into an easy-to-see annotation view like that of
 <img width="1552" alt="image" src="https://github.com/RyotaUshio/obsidian-pdf-plus/assets/72342591/562ede4f-eb85-4d4d-8355-34a092f9c88d">
 
 
-It is essential to wrap both the link and your comment with a callout; it makes it possible to render them in a single backlink view item at the same time.
+It is essential to wrap both the link and your comment with a callout (or blockquote); it makes it possible to render them in a single backlink view item at the same time.
 
 
 
