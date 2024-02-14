@@ -3,6 +3,7 @@ For example, a book might have a preface numbered "i", "ii", "iii", ... and the 
 
 > [!NOTE]
 > Here, the phrase "page number" or "page index" refers to the relative position of a page within a PDF document, expressed as how many pages away the page is from the first page of the document.
+> The first page always has page number 1, and it is incremented one by one.
 
 In Obsidian, you can see the page number (index) and page label of each PDF page in the toolbar:
 
@@ -31,18 +32,18 @@ As a result, if you choose the _update_ strategy when splitting the PDF or use r
 
 You can avoid this pitfall as follows:
 
-### Make sure your PDFs have page labels
+### 1. Make sure your PDFs have page labels
 
-1. A PDF file does not necessarily have page labels. So, when you import a PDF file into your vault, first check if it has page labels. You can check it by looking at the page number counter in the PDF toolbar as I explained earlier.
-2. If it doesn't, manually set page numbers with the PDF++ command "Edit page labels".
+- A PDF file does not necessarily come with page labels out of the box. So, when you import a PDF file into your vault, first check if it has page labels. You can check it by looking at the page number counter in the PDF toolbar as I explained earlier.
+- If it doesn't, manually set page numbers with the PDF++ command "Edit page labels".
 
-### Use page labels instead of page numbers (indices) in your display text templates
+### 2. Use page labels instead of page numbers (indices) in your display text templates
 
 Obsidian's default format is `{{file.basename}}, page {{page}}`.
 It is not very ideal because it contains the raw page number, which will be obsolete once a page reorganization such as insertion, deletion, or extraction takes place.
 
-Instead, I recommend to use templates such as `{{file.basename}}, page {{pageLabel}}`.
+Instead, I recommend to use page labels, like so `{{file.basename}}, page {{pageLabel}}`.
 
-### Use the _keep_ strategy when reorganizing PDF pages
+### 3. Use the _keep_ strategy when reorganizing PDF pages
 
 It ensures the page labels won't change (and hence the display text won't become outdated) even after the page manipulation (insertion etc).
