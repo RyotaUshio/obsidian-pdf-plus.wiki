@@ -9,4 +9,5 @@ In this example, "ii" is the page label whereas "3" is the page number.
 
 <img src="https://github.com/RyotaUshio/obsidian-pdf-plus/assets/72342591/1edcc414-9f06-45ac-8aa7-d6dde88c8e62" alt="Keep page labels" width=800>
 
-<img src="https://github.com/RyotaUshio/obsidian-pdf-plus/assets/72342591/c6b781d4-d10e-4e39-81b8-c4222bfef499" alt="Update page labels" width=800>
+<img src="https://github.com/RyotaUshio/obsidian-pdf-plus/assets/72342591/142d45c8-1f4b-4bc9-aa63-9ca9c8e303c8" alt="Update page labels" width=800>
+
