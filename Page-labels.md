@@ -2,7 +2,7 @@ Each page in a PDF document can be assigned a ***page label***, which can be dif
 For example, a book might have a preface numbered "i", "ii", "iii", ... and the main content numbered "1", "2", "3", ...
 
 > [!NOTE]
-> Here, the phrase "page number" or "page index" refers to the absolute position of a page within a PDF document, expressed as how many pages away the page is from the first page of the document.
+> Here, the phrase "page number" or "page index" refers to the absolute position of a page within a PDF document, expressed as how many pages away the page is from the beginning of the document.
 > The first page always has page number 1, and it is incremented one by one.
 
 In Obsidian, you can see the page number (index) and page label of each PDF page in the toolbar:
