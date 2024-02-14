@@ -40,7 +40,7 @@ You can avoid this pitfall as follows:
 ### 2. Use page labels instead of page numbers (indices) in your display text templates
 
 Obsidian's default format is `{{file.basename}}, page {{page}}`.
-It is not very ideal because it contains the raw page number, which will be obsolete once a page reorganization such as insertion, deletion, or extraction takes place.
+It is not very ideal because it contains the raw page number (`page`), which will be obsolete once a page reorganization such as insertion, deletion, or extraction takes place.
 
 Instead, I recommend to use page labels, like so `{{file.basename}}, page {{pageLabel}}`.
 
