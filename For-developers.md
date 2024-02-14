@@ -1,5 +1,5 @@
 PDF++ exposes the plugin (`PDFPlus`) instance as the `pdfPlus` global variable.
-You can access various functions from `pdfPlus.api`. Its methods include:
+You can access various functions from `pdfPlus.lib`. Its methods include:
 
 - `getPDFDocument`: get the reference to PDF.js's `PDFDocumentProxy` object
 - `getPage`: get the reference to PDF.js's `PDFPageProxy` object
@@ -26,7 +26,7 @@ on(name: "pdf-menu", callback: (menu: Menu, data: { pageNumber: number, selectio
 // in the dev console
 const pageNumber = 2 // 1-based
 const annotationId = '1251R' // the string you get when copying a link to the annotation
-const annot = pdfPlus.api.getPDFViewerChild().getPage(pageNumber).annotationLayer.annotationLayer.getAnnotation(annotationId);
+const annot = pdfPlus.lib.getPDFViewerChild().getPage(pageNumber).annotationLayer.annotationLayer.getAnnotation(annotationId);
 console.log(annot)
 console.log(annot.data)
 ```
