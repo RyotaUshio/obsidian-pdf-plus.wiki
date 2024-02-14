@@ -7,6 +7,10 @@ In Obsidian, you can see the page number (index) and page label of each PDF page
 
 In this example, "ii" is the page label whereas "3" is the page number.
 
+## PDF page composer
+
+PDF++'s page composer allows you to choose how page labels should be processed when inserting/removing/extracting pages.
+
 <img src="https://github.com/RyotaUshio/obsidian-pdf-plus/assets/72342591/1edcc414-9f06-45ac-8aa7-d6dde88c8e62" alt="Keep page labels" width=800>
 
 <img src="https://github.com/RyotaUshio/obsidian-pdf-plus/assets/72342591/142d45c8-1f4b-4bc9-aa63-9ca9c8e303c8" alt="Update page labels" width=800>
