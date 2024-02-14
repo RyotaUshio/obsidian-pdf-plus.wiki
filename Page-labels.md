@@ -25,7 +25,7 @@ In most cases, I recommend _keep_. Why?
 
 Let's say you have a 300-page PDF of a textbook. For the sake of loading speed or sync performance, you might want to split this PDF into 
 smaller parts (e.g. chapters or sections).
-PDF++ offers a command that allows you to do this and auto-update the page numbers in all related links (`[[file.pdf#page=<PAGE_NUMBER>]]`) so that they can keep pointing to the correct destination pages.
+PDF++ offers a command that allows you to do this and auto-update the page numbers in all related links (`[[file.pdf#page=<PAGE_NUMBER>]]`) at the same time so that they can keep pointing to the correct destination pages.
 
 However, it does NOT update the display texts (`[[file.pdf#page=1|<DISPLAY_TEXT>]]`).
 As a result, if you choose the _update_ strategy when splitting the PDF or use raw page indices (the `page` template variable) in your display text templates, the display texts will become inconsistent with the updated document even though the link text itself will be updated accordingly.
