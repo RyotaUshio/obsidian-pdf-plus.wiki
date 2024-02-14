@@ -24,7 +24,7 @@ The figures below illustrate the two options available: _keep_ and _update_.
 In most cases, I recommend _keep_. Why?
 
 Let's say you have a 300-page PDF of a textbook. For the sake of loading speed or sync performance, you might want to split this PDF into 
-parts (e.g. chapters or sections).
+smaller parts (e.g. chapters or sections).
 PDF++ offers a command that allows you to do this and auto-update the page numbers in all related links (`[[file.pdf#page=<PAGE_NUMBER>]]`) so that they can keep pointing to the correct destination pages.
 
 However, it does NOT update the display texts (`[[file.pdf#page=1|<DISPLAY_TEXT>]]`).
