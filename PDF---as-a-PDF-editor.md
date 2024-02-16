@@ -16,15 +16,16 @@ It also takes care of updating page labels in the resulting PDFs properly, which
 
 ### Add, rename, move, and delete PDF outline items (a.k.a. table of contents / bookmarks)
 
-- Use the "Add to outline" command or the right-click menu to add an outline item to PDF
-- Use the right-click menu or drag-drop to move an outline item under another item
-- Use the right-click menu to rename or delete an outline item
+- Use the "Add to outline" command or the right-click menu to **add** an outline item to PDF
+- Use the right-click menu or drag-drop to **move** an outline item under another item
+- Use the right-click menu to **rename and delete** an outline item or **extract the pages in a section** as a separate PDF file
+- Also check out the commands "**Copy PDF outlines as markdown list/headings**"
 
 ### Add/edit page labels
 
-Each page in a PDF document can be assigned a **page label**, which can be different from the page number/index. For example, a book might have a preface numbered "i", "ii", "iii", ... and the main content numbered "1", "2", "3", ...
+Each page in a PDF document can be assigned a *page label*, which can be different from the page number/index. For example, a book might have a preface numbered "i", "ii", "iii", ... and the main content numbered "1", "2", "3", ...
 
-PDF++ allows you to add custom page labels to PDFs without page labels or modifying existing page labels.
+PDF++ allows you to **add** custom page labels to PDFs without page labels or **modifying** existing page labels.
 
 (Using page labels in your link display texts will make your notes more robust to page insertion/deletion/extraction: see [here](https://github.com/RyotaUshio/obsidian-pdf-plus/wiki/Page-labels) for more details.)
 
