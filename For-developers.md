@@ -1,3 +1,8 @@
+- [How Obsidian loads PDF files](https://github.com/RyotaUshio/obsidian-pdf-plus/wiki/For-developers:-How-Obsidian-loads-PDF-files)
+- [Two PDF-related JavaScript libraries: PDF.js and pdf-lib](https://github.com/RyotaUshio/obsidian-pdf-plus/wiki/For-developers:-PDF.js-and-pdf%E2%80%90lib)
+
+---
+
 PDF++ exposes the plugin (`PDFPlus`) instance as the `pdfPlus` global variable.
 You can access various functions from `pdfPlus.lib`. Its methods include:
 
