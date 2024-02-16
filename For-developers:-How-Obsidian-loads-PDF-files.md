@@ -20,19 +20,19 @@ At this point, the file is not opened in that view. After that, the view's [`set
 
 Next, I will describe the processes specific to PDF files.
 
-### `PDFView extends EditableFileView`
+### class PDFView extends [EditableFileView](https://docs.obsidian.md/Reference/TypeScript+API/TextFileView)
 
-#### `onload`
+#### [`onload`](https://docs.obsidian.md/Reference/TypeScript+API/Component/onload)
 
 Registers a `vault.on("modify", ...)` event handler, which calls the `onLoadFile` method of the associated `PDFViewerComponent`.
 
-#### `onLoadFile`
+#### [`onLoadFile`](https://docs.obsidian.md/Reference/TypeScript+API/FileView/onLoadFile)
 
 Calls the `loadFile` method of the associated `PDFViewerComponent`.
 
-### `PDFViewerComponent extends Component`
+### class PDFViewerComponent extends [Component](https://docs.obsidian.md/Reference/TypeScript+API/Component)
 
-#### `onload`
+#### [`onload`](https://docs.obsidian.md/Reference/TypeScript+API/Component/onload)
 
 Creates a `PDFViewerChild` object and calls its `load` method.
 
@@ -41,6 +41,7 @@ Creates a `PDFViewerChild` object and calls its `load` method.
 Calls the `loadFile` method of the `child: PDFViewerChild`.
 
 ### `PDFViewerChild`
+
 
 
 
