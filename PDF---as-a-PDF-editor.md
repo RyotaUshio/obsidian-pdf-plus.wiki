@@ -16,6 +16,7 @@ It also takes care of updating page labels in the resulting PDFs properly, which
 - Use the "Add to outline" command or the right-click menu to **add** an outline item to PDF
 - Use the right-click menu or drag-drop to **move** an outline item under another
 - Use the right-click menu to **rename and delete** an outline item or **extract the pages in a section** as a separate PDF file
+- Use the right-click menu or drag-drop to copy a link to the section as an Obsidian link
 - Also check out the commands "**Copy PDF outlines as markdown list/headings**"
 
 ## Add/edit page labels
