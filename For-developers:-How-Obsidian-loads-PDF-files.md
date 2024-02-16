@@ -40,7 +40,9 @@ Creates a `PDFViewerChild` object and calls its `load` method.
 
 Calls the `loadFile` method of the `child: PDFViewerChild`.
 
-### `PDFViewerChild`
+### class PDFViewerChild
+
+Wraps PDF.js viewer and bridges between PDF.js and Obsidian.
 
 
 
