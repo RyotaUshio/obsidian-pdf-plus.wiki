@@ -38,6 +38,6 @@ console.log(annot.data)
 
 ## Resources
 
-- [The PDF specification](https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf).
+- The PDF specification ([PDF 1.7](https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf), [PDF 2.0](https://pdfa.org/sponsored-standards)).
 - [pdfAnnotate](https://github.com/highkite/pdfAnnotate)'s README is a great resource for how PDFs work. Especially, [it mentions an error in the PDF specification](https://github.com/highkite/pdfAnnotate?tab=readme-ov-file#quadpoints), which was very helpful.
 - Mozilla PDF.js's recommendations: https://github.com/mozilla/pdf.js?tab=readme-ov-file#learning
