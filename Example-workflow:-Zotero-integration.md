@@ -1,5 +1,4 @@
-
-[My Template](https://gist.github.com/RyotaUshio/ca6eae6b830e11a71b8fa101d5f05d67)
+[My Template](https://gist.github.com/RyotaUshio/ca6eae6b830e11a71b8fa101d5f05d67) (note: I'm using the ZotFile addon)
 
 You can ignore all the properties but `PDF` and `citet`.
 
