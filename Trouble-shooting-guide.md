@@ -9,3 +9,5 @@ If so, please exit Restrict mode and turn **off** all the plugins.
 Then, **turn on the plugins and CSS snippets one by one** to identify the one that causes the bug.
 
 I know this is tedious but it's necessary steps. Thank you for your cooperation!
+
+You can also ask questions on [GitHub Discussions](https://github.com/RyotaUshio/obsidian-pdf-plus/discussions) to ask for help from other users.
