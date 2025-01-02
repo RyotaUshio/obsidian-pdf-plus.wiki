@@ -1,4 +1,4 @@
-If you want to report a bug but it cannot be reproduced in the sandbox vault, please **figure out the minimal setup where the bug takes place** in your vault as follows.
+If you want to report a bug but it cannot be reproduced in a minimal testing vault, please **figure out the minimal setup where the bug takes place** in your vault as follows.
 
 - Switch to the default theme, and toggle off any custom CSS snippets (**Settings > Appearance > CSS snippets**).
 - Disable all plugins by entering Restricted mode (**Settings > Community plugins > Restricted mode > "Turn on"**) and ***restart Obsidian***. 
